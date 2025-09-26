@@ -8,11 +8,10 @@ Easily convert between **timestamps**, **dates**, and **epochs**, and perform qu
 
 ## 📸 Screenshots
 
-### Timestamp Conversion
-<img width="756" height="479" alt="screenshot showing timestamp converter" src="https://github.com/user-attachments/assets/42229ee4-177f-4fb7-8263-b30323eec8f5" />
+<img width="803" height="514" alt="image" src="https://github.com/user-attachments/assets/04a1bbc0-5911-4560-b308-c747b3df4774" />
 
-### Interactive Time Adjuster
-<img width="755" height="476" alt="screenshot showing interactive time adjustment" src="https://github.com/user-attachments/assets/410c5465-8f7a-475c-a805-ad2541ef7976" />
+<img width="780" height="501" alt="image" src="https://github.com/user-attachments/assets/ab3c2460-2686-4bbb-8efc-d284ae0ae0fa" />
+
 
 ---
 
